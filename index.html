@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gardex.Hub - Портфолио</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;font-family:'Arial',sans-serif}
+        body{background:#000;color:#fff;min-height:100vh;overflow-x:hidden;line-height:1.6}
+        .container{max-width:1400px;margin:0 auto;padding:0 20px}
+        header{padding:30px 0;border-bottom:1px solid #333}
+        .header-content{display:flex;justify-content:space-between;align-items:center}
+        .logo{font-size:2rem;font-weight:800;text-transform:uppercase;letter-spacing:2px}
+        .logo-main{color:#fff}.logo-hub{color:#888}
+        nav{display:flex;gap:30px}
+        nav a{color:#fff;text-decoration:none;font-size:.9rem;text-transform:uppercase;letter-spacing:1px;transition:color .3s}
+        nav a:hover{color:#888}
+        .order-btn{background:#fff;color:#000;padding:12px 25px;border:none;text-transform:uppercase;font-weight:bold;letter-spacing:1px;cursor:pointer;transition:all .3s}
+        .order-btn:hover{background:#888;color:#fff}
+        .hero{padding:100px 0}
+        .hero-content{display:flex;justify-content:space-between;align-items:flex-start}
+        .hero-left{flex:1;padding-right:50px}
+        .hero-right{flex:1;text-align:right}
+        .main-title{font-size:4rem;font-weight:800;text-transform:uppercase;letter-spacing:3px;line-height:1.1;margin-bottom:30px}
+        .portfolio-text{font-size:3.5rem;font-weight:800;text-transform:uppercase;letter-spacing:3px;line-height:1.1;color:#888}
+        .hero-description{font-size:1.1rem;color:#ccc;margin-bottom:40px;max-width:500px}
+        .social-text{font-size:1rem;color:#888;margin-bottom:20px;text-transform:uppercase;letter-spacing:1px}
+        .telegram-link{display:inline-flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-size:1.1rem;padding:10px 20px;border:1px solid #333;transition:all .3s}
+        .telegram-link:hover{background:#333;border-color:#fff}
+        .services{padding:80px 0;border-top:1px solid #333;border-bottom:1px solid #333}
+        .section-title{font-size:1.2rem;text-transform:uppercase;letter-spacing:2px;margin-bottom:50px;color:#888}
+        .services-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:30px}
+        .service-item{padding:20px;border:1px solid #333;transition:all .3s;min-height:180px}
+        .service-item:hover{border-color:#888;background:#111}
+        .service-title{font-size:1.5rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;margin-bottom:15px}
+        .service-description{color:#888;font-size:.9rem}
+        footer{padding:50px 0;text-align:center;color:#888;font-size:.9rem}
+        .copyright{margin-top:30px}
+        @media (max-width:1024px){.hero-content{flex-direction:column}.hero-left,.hero-right{width:100%;padding-right:0;text-align:left}.hero-right{margin-top:50px}.main-title,.portfolio-text{font-size:3rem}}
+        @media (max-width:768px){.header-content{flex-direction:column;gap:20px}nav{flex-wrap:wrap;justify-content:center;gap:15px}.main-title,.portfolio-text{font-size:2.5rem}.services-grid{grid-template-columns:1fr}}
+        @media (max-width:480px){.main-title,.portfolio-text{font-size:2rem}.hero{padding:60px 0}nav a{font-size:.8rem}.order-btn{padding:10px 20px;font-size:.8rem}}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-content">
+                <div class="logo"><span class="logo-main">GARDEX</span><span class="logo-hub">.HUB</span></div>
+                <nav>
+                    <a href="#services">Наши услуги</a>
+                    <a href="#portfolio">Портфолио</a>
+                    <a href="#blog">Блог</a>
+                    <a href="#team">Команда</a>
+                    <a href="#about">О нас</a>
+                    <a href="#development">Разработка</a>
+                    <a href="#connect">Связаться с нами</a>
+                </nav>
+                <button class="order-btn" onclick="window.open('https://t.me/backgardex','_blank')">Заказать</button>
+            </div>
+        </header>
+        <section class="hero">
+            <div class="hero-content">
+                <div class="hero-left">
+                    <h1 class="main-title">GARDEX<br>ПРОЕКТЫ</h1>
+                    <div class="portfolio-text">Портфолио</div>
+                    <p class="hero-description">Мы командой Gardex.Hub, и мы разработаем уникальный проект именно для вас.</p>
+                </div>
+                <div class="hero-right">
+                    <div class="social-text">Связь со мной</div>
+                    <a href="https://t.me/backgardex" class="telegram-link" target="_blank"><i class="fab fa-telegram"></i> Telegram @backgardex</a>
+                </div>
+            </div>
+        </section>
+        <section class="services" id="services">
+            <h2 class="section-title">Наши услуги</h2>
+            <div class="services-grid">
+                <div class="service-item"><h3 class="service-title">Веб-разработка</h3><p class="service-description">Создание современных веб-сайтов и веб-приложений с уникальным дизайном.</p></div>
+                <div class="service-item"><h3 class="service-title">UI/UX дизайн</h3><p class="service-description">Проектирование пользовательских интерфейсов и опыта взаимодействия.</p></div>
+                <div class="service-item"><h3 class="service-title">Мобильные приложения</h3><p class="service-description">Разработка нативных и кроссплатформенных мобильных приложений.</p></div>
+                <div class="service-item"><h3 class="service-title">Брендинг</h3><p class="service-description">Создание уникального визуального образа и айдентики для бренда.</p></div>
+            </div>
+        </section>
+        <footer>
+            <p>© 2023 Gardex.Hub. Все права защищены.</p>
+            <p class="copyright">Связь со мной: Telegram @backgardex</p>
+        </footer>
+    </div>
+    <script>
+        document.querySelectorAll('nav a').forEach(anchor=>{
+            anchor.addEventListener('click',function(e){
+                e.preventDefault();
+                const targetId=this.getAttribute('href');
+                if(targetId.startsWith('#')){
+                    const targetElement=document.querySelector(targetId);
+                    if(targetElement){
+                        window.scrollTo({top:targetElement.offsetTop-80,behavior:'smooth'});
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
